@@ -13,3 +13,8 @@
  - hello world using node.js console.log
  - hello world web page
  - hello world node file
+4. .js types and variables
+ - excersize: get input from the command line
+ - excersize: write messages to the shell window
+ - question: how to get and respond to user input
+ - answer: introduce types and variables
