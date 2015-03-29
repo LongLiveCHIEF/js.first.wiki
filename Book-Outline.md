@@ -1,7 +1,4 @@
-## js.first Outline
-
-
-### Chapters
+## Chapters
 
 1. Introduction
  - how to get help
